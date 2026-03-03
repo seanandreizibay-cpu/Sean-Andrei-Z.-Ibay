@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>College Enrollment Form</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(to right, #1f4037, #99f2c8);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+    }
+
+    .container {
+        background: white;
+        padding: 30px;
+        width: 500px;
+        border-radius: 10px;
+        box-shadow: 0 0 15px rgba(0,0,0,0.3);
+    }
+
+    h1 {
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    label {
+        font-weight: bold;
+        display: block;
+        margin-top: 10px;
+    }
+
+    input, select {
+        width: 100%;
+        padding: 8px;
+        margin-top: 5px;
+        border-radius: 5px;
+        border: 1px solid #ccc;
+    }
+
+    .radio-group {
+        display: flex;
+        gap: 15px;
+        margin-top: 5px;
+    }
+
+    .buttons {
+        margin-top: 20px;
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .buttons input {
+        width: 48%;
+        background-color: black;
+        color: white;
+        border: none;
+        cursor: pointer;
+    }
+
+    .buttons input:hover {
+        background-color: #333;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>College Enrollment Form</h1>
+
+    <form>
+
+        <label>First Name:</label>
+        <input type="text" placeholder="Enter First Name" required>
+
+        <label>Middle Name:</label>
+        <input type="text" placeholder="Enter Middle Name">
+
+        <label>Last Name:</label>
+        <input type="text" placeholder="Enter Last Name" required>
+
+        <label>Birth Date:</label>
+        <input type="date">
+        <input type="time">
+
+        <label>Age:</label>
+        <input type="number">
+
+        <label>Year Level:</label>
+        <select required>
+            <option value="">Select Year Level</option>
+            <option>1st Year</option>
+            <option>2nd Year</option>
+            <option>3rd Year</option>
+            <option>4th Year</option>
+        </select>
+
+        <label>Course:</label>
+        <select required>
+            <option value="">Select Course</option>
+            <option>ACT</option>
+            <option>BSOA</option>
+            <option>HM</option>
+        </select>
+
+        <label>Citizenship:</label>
+        <input type="text">
+
+        <label>Sex:</label>
+        <div class="radio-group">
+            <label><input type="radio" name="gender"> Male</label>
+            <label><input type="radio" name="gender"> Female</label>
+        </div>
+
+        <label>Civil Status:</label>
+        <input type="text">
+
+        <label>Region:</label>
+        <input type="text">
+
+        <label>Province:</label>
+        <input type="text">
+
+        <label>City:</label>
+        <input type="text">
+
+        <label>Barangay:</label>
+        <input type="text">
+
+        <label>House No/Street:</label>
+        <input type="text">
+
+        <label>Contact No:</label>
+        <input type="tel">
+
+        <label>Credentials Submitted:</label>
+        <select required>
+            <option value="">Select Credentials</option>
+            <option>Form 138 (High School)</option>
+            <option>Form 137</option>
+            <option>Birth Certificate</option>
+            <option>Good Moral Character</option>
+            <option>Transcript of Records</option>
+            <option>Certificate of Credentials</option>
+            <option>Summer Permit</option>
+            <option>Picture</option>
+        </select>
+
+        <div class="buttons">
+            <input type="submit" value="Register">
+            <input type="reset" value="Clear">
+        </div>
+
+    </form>
+</div>
+
+</body>
+</html>
